@@ -6,8 +6,11 @@
 - Simple text response for staements
 - Emoji Reactions
 - Basic text messsage to user
+- Basic test command
 ## Tech Used
 - Hosted on Hack Club Nest
+
+  Demo Server: https://app.slack.com/client/E09V59WQY1E/C0CTYMEGVAR
 
 
 **AI USAGE DECLERATIOM:**
