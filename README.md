@@ -10,7 +10,7 @@
 ## Tech Used
 - Hosted on Hack Club Nest
 
-  Demo Server: https://app.slack.com/client/E09V59WQY1E/C0CTYMEGVAR
+  Demo Server: https://hackclub.enterprise.slack.com/archives/C0CTYMEGVAR
 
 
 **AI USAGE DECLERATIOM:**
